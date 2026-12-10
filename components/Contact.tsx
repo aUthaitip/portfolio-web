@@ -35,7 +35,7 @@ export default function Contact({ profile }: { profile?: Profile | null }) {
             <p className="contact-description">{homeData.contact.description[lang]}</p>
             <dl className="contact-details">
               <div><dt>{homeData.contact.email[lang]}</dt><dd><a href={`mailto:${email}`} className="text-link">{email}<ArrowUpRight aria-hidden="true" /></a></dd></div>
-              <div><dt>{homeData.contact.phone[lang]}</dt><dd><a href="tel:+66981972472" className="text-link">+66 98 197 2472<ArrowUpRight aria-hidden="true" /></a></dd></div>
+              <div><dt>{homeData.contact.phone[lang]}</dt><dd><a href="tel:+66981972742" className="text-link">0981972742<ArrowUpRight aria-hidden="true" /></a></dd></div>
               <div><dt>{homeData.contact.location[lang]}</dt><dd>Bangkok, Thailand</dd></div>
             </dl>
             <div className="contact-social"><a href={profile?.githubUrl || 'https://github.com/aUthaitip'} target="_blank" rel="noopener noreferrer" className="text-link">GitHub<ArrowUpRight aria-hidden="true" /></a>{profile?.linkedinUrl && <a href={profile.linkedinUrl} target="_blank" rel="noopener noreferrer" className="text-link">LinkedIn<ArrowUpRight aria-hidden="true" /></a>}</div>
